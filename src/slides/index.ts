@@ -75,7 +75,7 @@ export const SLIDES: SlideMeta[] = [
     theme: 'dark',
     Component: S09Demo,
     notes:
-      'Open stake-sync-ui.vercel.app. If the network fails, click the six demo steps (or press Up/Down) to walk through the screenshots. Everything runs on Stellar mainnet with real USDC.',
+      'Open usestakesync.xyz. If the network fails, click the six demo steps (or press Up/Down) to walk through the screenshots. Everything runs on Stellar mainnet with real USDC.',
   },
   {
     title: 'Make consistency worth something.',
