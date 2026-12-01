@@ -1,8 +1,8 @@
 import { createContext, useContext, type ReactNode } from 'react'
 import { motion } from 'motion/react'
 
-export const LIVE_URL = 'https://stake-sync-ui.vercel.app'
-export const LIVE_HOST = 'stake-sync-ui.vercel.app'
+export const LIVE_URL = 'https://usestakesync.xyz'
+export const LIVE_HOST = 'usestakesync.xyz'
 
 /** True when a slide is rendered as a thumbnail or in scroll mode: no entrance animation. */
 export const StaticCtx = createContext(false)
